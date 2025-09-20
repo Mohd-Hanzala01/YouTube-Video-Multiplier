@@ -8,8 +8,8 @@ import Index from "./pages/Index";
 import VideoGrid from "./pages/VideoGrid";
 import NotFound from "./pages/NotFound";
 
-// ✅ Correct path + correct casing + capitalized
-import Footer from "./components/ui/Footer";
+// ✅ import from the right place, with correct case
+import Footer from "./components/Footer";
 
 const queryClient = new QueryClient();
 
@@ -20,7 +20,6 @@ const App: React.FC = () => {
         <Toaster />
         <BrowserRouter>
           <div className="flex flex-col min-h-screen">
-            {/* main content */}
             <main className="flex-grow">
               <Routes>
                 <Route path="/" element={<Index />} />
@@ -28,9 +27,8 @@ const App: React.FC = () => {
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </main>
-
-            {/* footer */}
-            <Footer /> {/* use your component */}
+            {/* ✅ your custom Footer component */}
+            <Footer />
           </div>
         </BrowserRouter>
       </TooltipProvider>
