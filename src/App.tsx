@@ -1,3 +1,4 @@
+// App.tsx
 import React from "react";
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -6,6 +7,8 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import VideoGrid from "./pages/VideoGrid";
 import NotFound from "./pages/NotFound";
+
+// ✅ Correct path + correct casing + capitalized
 import Footer from "./components/ui/Footer";
 
 const queryClient = new QueryClient();
@@ -27,7 +30,7 @@ const App: React.FC = () => {
             </main>
 
             {/* footer */}
-            <Footer />
+            <Footer /> {/* use your component */}
           </div>
         </BrowserRouter>
       </TooltipProvider>
